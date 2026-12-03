@@ -20,7 +20,7 @@ def obter_pistas(tentativa, segredo):
         elif tentativa[i] in segredo:
             pistas.append("Pico")
 
-    if not pistas:
+    if len(pistas) == 0:
         return "Bagels"
 
     pistas.sort()
